@@ -1,196 +1,187 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy – Pet Body Language</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Pet Body Language — Privacy Policy e Termini di Utilizzo</title>
 <style>
+  :root {
+    --bg: #F7F4EF;
+    --card: #FFFFFF;
+    --text: #2F2A26;
+    --text-muted: #6D6259;
+    --accent: #8B6B4A;
+    --accent-light: #FFF6EA;
+    --border: #E8DED2;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1C1815;
+      --card: #26211D;
+      --text: #F1ECE5;
+      --text-muted: #B8ACA0;
+      --accent: #C9A583;
+      --accent-light: #332920;
+      --border: #3A322B;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1C1815;
+    --card: #26211D;
+    --text: #F1ECE5;
+    --text-muted: #B8ACA0;
+    --accent: #C9A583;
+    --accent-light: #332920;
+    --border: #3A322B;
+  }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  * { box-sizing: border-box; }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 40px 20px 80px;
-    color: #2F2A26;
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.6;
-    background: #FFFDFB;
   }
-  h1 {
-    font-size: 28px;
-    margin-bottom: 4px;
-    color: #2F2A26;
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
   }
-  .subtitle {
-    color: #6D6259;
-    font-size: 14px;
+  header {
+    text-align: center;
     margin-bottom: 32px;
   }
-  h2 {
-    font-size: 19px;
-    margin-top: 36px;
-    color: #8B6B4A;
-    border-bottom: 1px solid #E8DED2;
-    padding-bottom: 6px;
+  .icon {
+    font-size: 40px;
+    margin-bottom: 8px;
   }
-  h3 {
-    font-size: 15px;
-    margin-top: 20px;
-    color: #2F2A26;
+  h1 {
+    font-size: 26px;
+    margin: 0 0 6px;
   }
-  p, li { font-size: 15px; }
-  ul { padding-left: 22px; }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 12px 0 20px;
+  .updated {
+    color: var(--text-muted);
     font-size: 14px;
   }
-  th, td {
-    text-align: left;
-    padding: 8px 10px;
-    border: 1px solid #E8DED2;
-    vertical-align: top;
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin: 24px 0 32px;
   }
-  th {
-    background: #FFF6EA;
-    color: #9B5A2E;
-  }
-  .placeholder {
-    background: #FFF3CD;
-    padding: 1px 5px;
-    border-radius: 4px;
-    color: #7A5A00;
-    font-weight: 600;
-  }
-  .note {
-    background: #FFF6EA;
-    border: 1px solid #E8DED2;
-    border-radius: 10px;
-    padding: 14px 16px;
-    font-size: 14px;
-    margin: 20px 0;
-  }
-  footer {
-    margin-top: 60px;
+  nav a {
+    background: var(--accent-light);
+    color: var(--accent);
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 999px;
     font-size: 13px;
-    color: #6D6259;
+    font-weight: 600;
+    border: 1px solid var(--border);
+  }
+  section {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border);
+  }
+  section h2 {
+    font-size: 19px;
+    margin: 0 0 14px;
+    color: var(--accent);
+  }
+  section h3 {
+    font-size: 15px;
+    margin: 20px 0 6px;
+  }
+  p {
+    margin: 0 0 14px;
+    color: var(--text);
+    font-size: 15px;
+  }
+  p:last-child { margin-bottom: 0; }
+  .muted { color: var(--text-muted); font-size: 14px; }
+  footer {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-top: 40px;
+  }
+  a.contact { color: var(--accent); }
+  .overflow-safe {
+    overflow-x: auto;
   }
 </style>
 </head>
 <body>
+  <div class="wrap">
+    <header>
+      <div class="icon">🐾</div>
+      <h1>Pet Body Language</h1>
+      <div class="updated">Privacy Policy e Termini di Utilizzo — Ultimo aggiornamento: 21 settembre 2026</div>
+    </header>
 
-<h1>Privacy Policy</h1>
-<p class="subtitle">App: Pet Body Language — Ultimo aggiornamento: 16 luglio 2026</p>
+    <nav>
+      <a href="#disclaimer">Disclaimer veterinario</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#termini">Termini di utilizzo</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
 
-<p>La presente Privacy Policy descrive come <strong>GFDevelopment</strong>
-("noi", "il Titolare") raccoglie, utilizza e protegge i dati personali degli utenti ("tu", "l'utente")
-dell'applicazione mobile <strong>Pet Body Language</strong> ("l'App"), disponibile su App Store e Google Play.</p>
+    <section id="disclaimer">
+      <h2>Disclaimer veterinario</h2>
+      <p>Pet Body Language è uno strumento educativo e informativo. Le analisi generate dall'intelligenza artificiale sono interpretazioni indicative del linguaggio del corpo dell'animale, basate su modelli statistici, e possono contenere errori, imprecisioni o omissioni. Non costituiscono in alcun caso una diagnosi, una prescrizione, un consulto veterinario o un parere medico professionale, e non devono essere utilizzate come sostituto di una visita veterinaria.</p>
+      <p>L'utente riconosce ed accetta che l'affidamento a tali analisi avviene a proprio esclusivo rischio. GF Development non garantisce l'accuratezza, la completezza o l'idoneità delle analisi per uno scopo specifico, e declina ogni responsabilità per danni diretti, indiretti, incidentali o consequenziali derivanti dall'uso o dall'impossibilità di uso del servizio, nei limiti massimi consentiti dalla legge applicabile.</p>
+      <p><strong>In presenza di dolore, difficoltà respiratorie, traumi, vomito persistente, apatia, aggressività improvvisa, zoppia, sanguinamento, convulsioni o qualsiasi altro segnale preoccupante, contattare immediatamente un veterinario.</strong></p>
+    </section>
 
-<p>Utilizzando l'App accetti le pratiche descritte in questo documento. Se non sei d'accordo,
-ti invitiamo a non utilizzare l'App.</p>
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
 
-<h2>1. Titolare del trattamento</h2>
-<p>
-GFDevelopment<br>
-Email di contatto: petbodylanguage@gmail.com
-</p>
+      <h3>Titolare del trattamento</h3>
+      <p>GF Development, Milano, Italia. Contatto: <a class="contact" href="mailto:petbodylanguage@gmail.com">petbodylanguage@gmail.com</a></p>
 
-<h2>2. Dati che raccogliamo</h2>
+      <h3>Dati trattati</h3>
+      <p>Indirizzo email, profili degli animali, immagini e video caricati per l'analisi, risultati delle analisi, dati tecnici del dispositivo, informazioni relative agli acquisti Premium.</p>
 
-<h3>2.1 Dati dell'account</h3>
-<ul>
-  <li><strong>Indirizzo email e password</strong> (gestiti tramite Firebase Authentication di Google, in forma cifrata — non abbiamo accesso alla password in chiaro)</li>
-  <li>Identificativo utente univoco (UID) generato da Firebase</li>
-</ul>
+      <h3>Finalità e base giuridica</h3>
+      <p>I dati sono trattati per l'esecuzione del servizio richiesto dall'utente (art. 6.1.b GDPR — esecuzione di un contratto), per adempiere a obblighi di legge (es. fatturazione) e, ove applicabile, sulla base del consenso dell'utente. Il trattamento include: erogazione del servizio di analisi, salvataggio di profili e storico, gestione dell'autenticazione, applicazione dei limiti d'uso gratuiti, gestione degli abbonamenti, sicurezza dell'app.</p>
 
-<h3>2.2 Dati sugli animali domestici ("pet profile")</h3>
-<ul>
-  <li>Nome, specie, razza, età e note che inserisci relativamente ai tuoi animali</li>
-</ul>
+      <h3>Servizi terzi e trasferimento dati</h3>
+      <p>Per erogare il servizio ci avvaliamo di fornitori terzi che agiscono come responsabili del trattamento o titolari autonomi secondo i rispettivi termini: Firebase (Google) per autenticazione e archiviazione dati, OpenAI per l'elaborazione delle analisi tramite intelligenza artificiale, RevenueCat per la gestione degli abbonamenti. Alcuni di questi fornitori (in particolare OpenAI) possono trattare i dati al di fuori dello Spazio Economico Europeo, in paesi per i quali la Commissione Europea non ha adottato una decisione di adeguatezza; in tali casi il trasferimento avviene sulla base di clausole contrattuali standard o meccanismi equivalenti previsti dal fornitore.</p>
 
-<h3>2.3 Foto e video caricati per l'analisi</h3>
-<ul>
-  <li>Le immagini o i brevi video del tuo animale che carichi o scatti nell'App per ottenere un'analisi del linguaggio del corpo</li>
-  <li>Questi contenuti vengono inviati a un nostro servizio backend (Cloud Function), che li elabora tramite un modello di intelligenza artificiale di terze parti (OpenAI) per generare il risultato dell'analisi</li>
-  <li>Il risultato dell'analisi (testo descrittivo, non un dato medico/veterinario certificato) viene salvato nella cronologia del tuo account, se scegli di conservarlo</li>
-</ul>
+      <h3>Conservazione</h3>
+      <p>I dati sono conservati per il tempo necessario a fornire il servizio e, successivamente, per il tempo richiesto da obblighi di legge. L'utente può richiedere la cancellazione dell'account e dei dati associati in qualsiasi momento dall'app.</p>
 
-<h3>2.4 Dati di abbonamento e acquisti</h3>
-<ul>
-  <li>Stato dell'abbonamento (attivo/non attivo) e identificativi di acquisto, gestiti tramite RevenueCat</li>
-  <li>I dati di pagamento veri e propri (numero carta, ecc.) <strong>non</strong> sono mai raccolti o visibili a noi: sono gestiti direttamente da Apple (App Store) o Google (Google Play)</li>
-</ul>
+      <h3>Diritti dell'utente</h3>
+      <p>Ai sensi degli artt. 15-22 GDPR, l'utente ha diritto di accedere ai propri dati, richiederne la rettifica, la cancellazione, la limitazione del trattamento, la portabilità, nonché di opporsi al trattamento. Le richieste possono essere inviate a <a class="contact" href="mailto:petbodylanguage@gmail.com">petbodylanguage@gmail.com</a>. L'utente ha inoltre diritto di proporre reclamo al Garante per la protezione dei dati personali (<a class="contact" href="https://www.garanteprivacy.it" target="_blank" rel="noopener">www.garanteprivacy.it</a>) o all'autorità di controllo del proprio paese di residenza.</p>
 
-<h3>2.5 Dati tecnici e di utilizzo</h3>
-<ul>
-  <li>Dati diagnostici e di utilizzo raccolti automaticamente da Firebase (es. crash, eventi di utilizzo di base)</li>
-  <li>Lingua selezionata nell'App</li>
-</ul>
+      <p class="muted">Non caricare contenuti che includano persone identificabili, dati sensibili di terzi o informazioni che non si desidera vengano trattate dai fornitori sopra indicati.</p>
+    </section>
 
-<div class="note">
-  <strong>Nota su animali e minori:</strong> l'App non richiede né raccoglie consapevolmente dati relativi a persone minorenni.
-  L'App non è destinata a un pubblico di minori di 13 anni. Se ritieni che un minore ci abbia fornito dati personali,
-  contattaci all'indirizzo indicato al punto 1 per la rimozione.
-</div>
+    <section id="termini">
+      <h2>Termini di utilizzo</h2>
+      <p>Utilizzando l'app, l'utente dichiara di avere almeno 16 anni (o l'età minima richiesta dalla legge del proprio paese per prestare validamente il consenso al trattamento dei dati) e accetta di utilizzarla esclusivamente per finalità lecite, informative e personali.</p>
+      <p>L'utente è l'unico responsabile dei contenuti caricati e delle decisioni prese sulla base dei risultati forniti dal servizio. Il servizio può contenere errori, limitazioni tecniche o interpretazioni incomplete. Nei limiti massimi consentiti dalla legge applicabile, GF Development non è responsabile per danni derivanti da decisioni prese senza consultare un veterinario qualificato, né per interruzioni, malfunzionamenti o indisponibilità temporanea del servizio.</p>
+      <p>Le funzionalità Premium, quando attive tramite abbonamento in-app, includono analisi illimitate, storico completo, rimozione della pubblicità e funzioni avanzate. Gli abbonamenti si rinnovano automaticamente salvo disdetta, secondo i termini e le modalità di cancellazione previsti da Apple App Store o Google Play Store (a seconda della piattaforma utilizzata); la gestione e la disdetta dell'abbonamento avvengono tramite le impostazioni dell'account dello store corrispondente.</p>
+      <p>GF Development si riserva il diritto di modificare, sospendere o interrompere il servizio, in tutto o in parte, con o senza preavviso, e di aggiornare i presenti termini; le modifiche sostanziali saranno comunicate all'interno dell'app.</p>
+      <p>I presenti termini sono regolati dalla legge italiana. Per qualsiasi controversia non risolta in via amichevole, ove non diversamente previsto da norme inderogabili a tutela del consumatore, sarà competente il foro di Milano.</p>
+    </section>
 
-<h2>3. Come utilizziamo i tuoi dati</h2>
-<ul>
-  <li>Per fornire il servizio di analisi del linguaggio del corpo del tuo animale</li>
-  <li>Per creare e gestire il tuo account e i profili dei tuoi animali</li>
-  <li>Per salvare la cronologia delle analisi, se lo desideri</li>
-  <li>Per gestire l'abbonamento Premium e le funzionalità sbloccate</li>
-  <li>Per migliorare la stabilità e le funzionalità dell'App (diagnostica tecnica)</li>
-  <li>Per rispondere a richieste di assistenza</li>
-</ul>
-<p>Non vendiamo i tuoi dati personali a terzi e non li utilizziamo per pubblicità comportamentale di terze parti
-(gli eventuali contenuti promozionali mostrati in App sono contenuti statici propri, non pubblicità profilata).</p>
+    <section id="contatti">
+      <h2>Contatti</h2>
+      <p>Per qualsiasi domanda su questa policy o sui tuoi dati, scrivi a <a class="contact" href="mailto:petbodylanguage@gmail.com">petbodylanguage@gmail.com</a></p>
+    </section>
 
-<h2>4. Con chi condividiamo i dati (fornitori terzi)</h2>
-<table>
-<tr><th>Fornitore</th><th>Finalità</th><th>Dati condivisi</th></tr>
-<tr><td>Google Firebase (Authentication, Firestore)</td><td>Autenticazione account e archiviazione dati (profili pet, cronologia)</td><td>Email, UID, profili pet, cronologia analisi</td></tr>
-<tr><td>OpenAI (tramite nostro backend/Cloud Function)</td><td>Analisi automatica di foto/video per generare il risultato sul linguaggio del corpo</td><td>Immagine/video caricato, senza dati identificativi dell'account</td></tr>
-<tr><td>RevenueCat</td><td>Gestione abbonamenti e acquisti in-app</td><td>Identificativo utente, stato abbonamento</td></tr>
-<tr><td>Apple App Store / Google Play</td><td>Elaborazione pagamenti</td><td>Dati di pagamento (gestiti interamente da Apple/Google)</td></tr>
-</table>
-
-<p>Questi fornitori possono elaborare dati anche su server situati fuori dallo Spazio Economico Europeo (ad es. Stati Uniti).
-In tal caso, ci affidiamo alle garanzie previste dai fornitori stessi (es. Clausole Contrattuali Standard) per assicurare
-un livello di protezione adeguato ai sensi del GDPR.</p>
-
-<h2>5. Conservazione dei dati</h2>
-<p>Conserviamo i tuoi dati per tutto il tempo in cui il tuo account rimane attivo. Puoi eliminare in qualsiasi momento
-i singoli elementi della cronologia analisi o richiedere la cancellazione completa dell'account e dei dati associati,
-contattandoci all'indirizzo indicato al punto 1.</p>
-
-<h2>6. I tuoi diritti</h2>
-<p>Se risiedi nell'Unione Europea (o in giurisdizioni con diritti equivalenti), hai il diritto di:</p>
-<ul>
-  <li>Accedere ai dati personali che trattiamo su di te</li>
-  <li>Richiederne la rettifica o la cancellazione</li>
-  <li>Richiedere la limitazione o opporti al trattamento</li>
-  <li>Richiedere la portabilità dei dati</li>
-  <li>Revocare il consenso in qualsiasi momento, senza pregiudicare la liceità del trattamento già effettuato</li>
-  <li>Proporre reclamo all'Autorità Garante per la protezione dei dati personali</li>
-</ul>
-<p>Per esercitare questi diritti, scrivi a: petbodylanguage@gmail.com</p>
-
-<h2>7. Sicurezza</h2>
-<p>Adottiamo misure tecniche e organizzative adeguate per proteggere i tuoi dati, tra cui l'autenticazione sicura
-tramite Firebase e regole di accesso ai dati che garantiscono che ogni utente possa leggere e modificare
-esclusivamente i propri dati.</p>
-
-<h2>8. Modifiche a questa Privacy Policy</h2>
-<p>Potremmo aggiornare periodicamente questa Privacy Policy. Le modifiche sostanziali ti saranno comunicate
-tramite l'App o altri canali appropriati. La data di "Ultimo aggiornamento" in cima alla pagina riflette
-la versione più recente.</p>
-
-<h2>9. Contatti</h2>
-<p>Per qualsiasi domanda su questa Privacy Policy o sul trattamento dei tuoi dati, scrivi a:
-petbodylanguage@gmail.com</p>
-
-<footer>
-  Pet Body Language — Privacy Policy
-</footer>
-
+    <footer>
+      GF Development · Milano, Italia · Pet Body Language
+    </footer>
+  </div>
 </body>
 </html>
